@@ -1,0 +1,29 @@
+button{
+    display: block !important;
+    width: 20vw;
+    margin: 20px auto !important;
+    background-color: lightgreen;
+    border: 2px solid #a1a1a1;
+    border-radius: 10px;
+}
+body{
+    padding: 20px;
+}
+table{
+    text-align: center;
+}
+tr{
+
+height: 5vh;
+
+}
+th{
+padding-right: 300px;
+ background-color: lightslategray;
+    border: 1px solid black;
+}
+.row{
+    text-align: center;
+    border: 3px solid #a1a1a1;
+    border-radius: 8px;
+}
